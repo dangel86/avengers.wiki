@@ -3,4 +3,4 @@
 Bienvenido a la wiki de vengadores
 
 ### Instalación
-[Instalación ](Instalaciob)
+[Instalación ](Instalacion)
